@@ -1,19 +1,18 @@
-### Hello there 👋
+## Hi, I'm João 👋
 
+Full Stack Developer from Rio de Janeiro with 7+ years of experience,
+currently building tools that help recruiters find candidates.
 
+**Main stack:** Node.js, TypeScript, React, Next.js
 
+**Also working with:** Go, C#, AWS (Lambda, SQS/SNS, EventBridge), Terraform
 
-<!--
-**GabsZero/gabszero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Interests:** software architecture, DDD, event-driven systems
 
-Here are some ideas to get you started:
+### Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [newsletter-rag](https://github.com/GabsZero/newsletter-rag): ask questions about your newsletters in natural language, 100% local (Next.js, pgvector, Ollama)
+- [url-shortener](https://github.com/GabsZero/url-shortener): load balancing, Redis caching and sharding in practice (Go)
+- [expense-api](https://github.com/GabsZero/expense-api) + [expenses-web](https://github.com/GabsZero/expenses-web): expense tracker (Go, Next.js)
+
+📫 joaogbdesouza@gmail.com
