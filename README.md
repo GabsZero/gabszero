@@ -1,6 +1,6 @@
-## Hi, I'm João 👋
+## Hi, I'm João de Souza 👋
 
-Full Stack Developer from Rio de Janeiro with 7+ years of experience,
+Full Stack Developer from Rio de Janeiro with 9 years of experience in web development,
 currently building tools that help recruiters find candidates.
 
 **Main stack:** Node.js, TypeScript, React, Next.js
